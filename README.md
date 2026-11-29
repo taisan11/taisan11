@@ -7,8 +7,8 @@
     <img src="https://komarev.com/ghpvc/?username=taisan11" alt="" />
   </p>
 </div>
-<h1># taisan11＜Sushi is very yammy</h1>
-<p>Hello!!Hello!!Hello!!!!!</p>
+<h1># taisan11＜Any comment here...</h1>
+<p>Hello!!!!!!!</p>
 <p>I'm 16 years old.</p>
 <p>I often use language is <b>JS</b>&<b>TS</b></p>
 <p>I like Rust!!!! in native code!!</p>
